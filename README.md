@@ -8,6 +8,12 @@ Lightweight Android RAM monitor. Java 7, no XML layouts, no AppCompat.
 
 ---
 
+## Screenshot
+
+![Screenshot](screenshot_1.png)
+
+---
+
 ## Features
 
 - Full-screen **RAM MONITOR** (black background, centered canvas)
